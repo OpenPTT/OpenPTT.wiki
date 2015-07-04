@@ -56,3 +56,4 @@
 
 `＄ cordova run ios`
 
+code 若有修改, 就再執行一次 cordova run 即可.
