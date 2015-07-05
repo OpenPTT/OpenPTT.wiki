@@ -15,10 +15,10 @@
 ### Mac
 `$ sudo npm install -g cordova`
 
+`$ sudo npm install -g ios-sim`
+
 ### Linux-Ubuntu
 `$ sudo npm install -g cordova`
-
-`$ sudo npm install -g ios-sim`
 
 ***
 
