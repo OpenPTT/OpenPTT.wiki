@@ -12,9 +12,10 @@
 ### Windows
 `c:\> npm install -g cordova`
 
-`c:\> npm install -g ios-sim`
+### Mac
+`$ sudo npm install -g cordova`
 
-### Mac & Linux-Ubuntu
+### Linux-Ubuntu
 `$ sudo npm install -g cordova`
 
 `$ sudo npm install -g ios-sim`
