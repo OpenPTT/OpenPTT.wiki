@@ -53,6 +53,9 @@
 ## 安裝必要的 plugin
 `$ cordova plugin add https://github.com/blocshop/sockets-for-cordova`
 
+> twy30: `Windows 8.1` + `npm v0.12.6` + `cordova@5.1.1`, 我遇到這個錯誤 `Error: EXDEV, cross-device link not permitted`.
+> 全知全能的 Internet 說，這是 `cordova@5.1.1` 的問題，用 `cordova@5.0.0` 可繞過這問題 ( `npm install -g cordova@5.0.0` 後再安裝此 plugin
+
 `$ cordova plugin add cordova-plugin-console`
 
 ***
