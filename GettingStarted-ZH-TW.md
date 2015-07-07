@@ -33,6 +33,11 @@
 `$ cd openptt`
 
 ## 加入要開發的目標平台
+
+### Windows Phone 8.1
+
+`$ cordova platform add windows8`
+
 ### Android
 `$ cordova platform add android`
 
