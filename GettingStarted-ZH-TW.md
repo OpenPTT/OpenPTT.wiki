@@ -12,6 +12,10 @@
 ### Windows
 `c:\> npm install -g cordova`
 
+> twy30: 以 npm (nodejs v0.12.6) 安裝 cordova@5.1.1 時，有遇到此 warning
+> `npm WARN installMany normalize-package-data was bundled with npm@1.3.4, but bundled package wasn't found in unpacked tree`
+> 目前看起來是沒有重大影響，試著執行 HelloWorld 專案也沒問題
+
 ### Mac
 `$ sudo npm install -g cordova`
 
