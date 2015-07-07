@@ -34,9 +34,15 @@
 
 ## 加入要開發的目標平台
 
-### Windows Phone 8.1
+### Windows Phone 8
 
-`$ cordova platform add windows8`
+`$ cordova platform add wp8`
+
+### Windows 8, 8.1, 10, Phone 8.1
+
+`$ cordova platform add windows`
+
+> twy30: 看起來 `windows` 與 `windows8` 的 template 是一樣的
 
 ### Android
 `$ cordova platform add android`
