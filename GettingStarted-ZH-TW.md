@@ -61,6 +61,11 @@
 ***
 
 ## 執行專案
+
+### Windows Phone 8.1
+
+VS2013 \ Solution Explorer \ CordovaApp.Phone \ Deploy
+
 ### Android
 `＄ cordova build android`
 
