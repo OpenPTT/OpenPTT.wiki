@@ -1,7 +1,15 @@
 # 開發環境
 ## 安裝 nodejs 和 npm
-### Windows & Mac
+### Windows
 * 到 [https://nodejs.org/](https://nodejs.org/) 下載安裝包，直接安裝
+
+### Mac
+* 到 [https://nodejs.org/](https://nodejs.org/) 下載安裝包，直接安裝
+* 或使用homebrew安裝
+
+`$ brew install npm`
+
+`$ brew install nodejs`
 
 ### Linux-Ubuntu
 `$ sudo apt-get install nodejs`
@@ -20,6 +28,8 @@
 `$ sudo npm install -g cordova`
 
 `$ sudo npm install -g ios-sim`
+
+> 使用homebrew可以不需要sudo
 
 ### Linux-Ubuntu
 `$ sudo npm install -g cordova`
@@ -74,6 +84,8 @@ VS2013 \ Solution Explorer \ CordovaApp.Phone \ Deploy
 `＄ cordova run android`
 
 ### iOS
+`＄ cd ./platform`
+
 `＄ cordova build ios`
 
 `＄ cordova emulate ios`
