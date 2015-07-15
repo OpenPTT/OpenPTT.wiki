@@ -1,0 +1,69 @@
+## 專案模組
+主要分成幾個部份：
+
+### 1.主框架
+
+目前是用 cordova，是和 device 有直接溝通的部份，plugin 有用到:
+
+* https://github.com/blocshop/sockets-for-cordova
+
+* cordova-plugin-console
+
+### 2.底層協定的實作
+
+這部份已大致完成，未來應該不會有太大改動，檔案有:
+
+* www/js/telnet.js (telnet 協定部份)
+
+* www/js/paramiko.js (ssh 協定部份)
+
+* www/js/ssh.js (ssh 協定部份)
+
+* www/js/ansiparser.js (處理控制碼的模組) 
+
+* www/js/termbuf.js (控制和存放所有資料的 buffer，中間層的 robot 從這邊取得資料)
+
+### 3.中間層 Robot 的實作
+
+這部份已作了一些雛型，還有很多改進空間，檔案有:
+
+* www/js/bbsCore.js (主要的 API 層，UI層只會接觸這個模組，不會接觸其他模組)
+
+* www/js/prefsHandler.js (處理設定值的模組，所有儲存動作都在這裡處理)
+
+* www/js/robot_ptt.js (針對不同站台的行為的機器人在這邊定義，接受 bbsCore 來的命令抓特定的資料，透過下層連線送出操作，然後從 termbuf 取出資料，返回給 bbsCore)
+
+* www/js/stringParser_ptt.js (針對不同站台定義一些字串分析和處理的函數)
+
+* www/js/term_view.js (處理 termbuf 轉 html 的模組)
+
+### 4.上層 UI 的實作
+
+這部份已作了一些雛型，未來底層和中間層穩定後，只要修改這層就可以更換 UI 相關的 framework，檔案有:
+
+* www/js/index.js (和 cordova 框架連接的部份，從 cordova 來的事件在此處理)
+
+* www/js/appController.js (angularJS 的controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
+
+* www/lib/angular/* (angularJS 的 lib)
+
+* www/lib/onsen/* (目前使用的 UI framework lib)
+
+* www/index.html (主 UI，目前是 angularJS 的view)
+
+### 5.其他週邊模組:
+
+* www/js/stringutil.js (一些其他的字串處理)
+
+* www/js/symbolTable.js (非等寬字元表，這個之後應該拿掉)
+
+* www/js/uao_conv.js (UAO 轉換的 library，如果要支援非 unicode 的站台就會用到)
+
+* www/js/uao_b2u_table.js (UAO 轉換表，big5 轉 unicode)
+
+* www/js/uao_u2b_table.js (UAO 轉換表，unicode 轉 big5)
+
+## 模組關係簡圖:
+
+BBS站台 ←→ Telnet/SSH ←→ termbuf ←→ robot ←→ bbsCore ←→ AppController ←→ UI/Html
+
