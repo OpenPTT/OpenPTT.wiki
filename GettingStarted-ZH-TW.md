@@ -95,3 +95,6 @@ VS2013 \ Solution Explorer \ CordovaApp.Phone \ Deploy
 `＄ cordova run ios`
 
 code 若有修改, 就再執行一次 cordova run 即可.
+
+### 繼續閱讀模組相關的文件：
+https://github.com/OpenPTT/OpenPTT/wiki/Module-ZH-TW
