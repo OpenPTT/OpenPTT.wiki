@@ -31,7 +31,7 @@
 
 * www/js/prefsHandler.js (處理設定值的模組，所有儲存動作都在這裡處理)
 
-* www/js/robot_ptt.js (針對不同站台的行為的機器人在這邊定義，接受 bbsCore 來的命令抓特定的資料，透過下層連線送出操作，然後從 termbuf 取出資料，返回給 bbsCore)
+* www/js/robot_ptt.js (針對不同站台的行為的機器人在這邊定義，接受 bbsCore 來的命令抓特定的資料，透過下層連線送出操作，然後從 termbuf 取出資料，返回給 bbsCore，再由 bbsCore 丟回給 UI 層作呈現)
 
 * www/js/stringParser_ptt.js (針對不同站台定義一些字串分析和處理的函數)
 
@@ -43,13 +43,13 @@
 
 * www/js/index.js (和 cordova 框架連接的部份，從 cordova 來的事件在此處理)
 
-* www/js/appController.js (angularJS 的controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
+* www/js/appController.js (angularJS 的 controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
 
 * www/lib/angular/* (angularJS 的 lib)
 
 * www/lib/onsen/* (目前使用的 UI framework lib)
 
-* www/index.html (主 UI，目前是 angularJS 的view)
+* www/index.html (主 UI，目前是 angularJS 的 view)
 
 ### 5.其他週邊模組:
 
