@@ -67,3 +67,14 @@
 
 BBS站台 ←→ Telnet/SSH ←→ termbuf ←→ robot ←→ bbsCore ←→ AppController ←→ UI/Html
 
+## 有關的資源:
+
+* https://cordova.apache.org/
+
+* http://onsen.io/
+
+* http://ionicons.com/
+
+
+
+
