@@ -35,6 +35,8 @@
 
 * www/js/stringParser_ptt.js (針對不同站台定義一些字串分析和處理的函數)
 
+* www/js/objDefine_ptt.js (定義了看版和文章這兩種物件, 可以透過物件上的方法去操作 robot 取得資料)
+
 * www/js/term_view.js (處理 termbuf 轉 html 的模組)
 
 ### 4.上層 UI 的實作
