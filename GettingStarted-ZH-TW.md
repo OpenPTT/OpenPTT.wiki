@@ -69,6 +69,7 @@
 > twy30: another workaround: `$ cordova plugin add cz.blocshop.socketsforcordova`
 
 `$ cordova plugin add cordova-plugin-console`
+`$ cordova plugin add cordova-plugin-globalization`
 
 ***
 
