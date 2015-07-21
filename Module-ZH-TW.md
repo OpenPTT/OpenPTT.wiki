@@ -5,9 +5,11 @@
 
 目前是用 cordova，是和 device 有直接溝通的部份，plugin 有用到:
 
-* https://github.com/blocshop/sockets-for-cordova
+* https://github.com/blocshop/sockets-for-cordova (連線用的 socket )
 
-* cordova-plugin-console
+* cordova-plugin-console (印 console，debug用)
+
+* cordova-plugin-globalization (偵測裝置語言用)
 
 ### 2.底層協定的實作
 
@@ -35,7 +37,7 @@
 
 * www/js/stringParser_ptt.js (針對不同站台定義一些字串分析和處理的函數)
 
-* www/js/objDefine_ptt.js (定義了看版和文章這兩種物件, 可以透過物件上的方法去操作 robot 取得資料)
+* www/js/objDefine_ptt.js (定義了看版/文章/信件，這三種物件，可以透過物件上的方法去操作 robot 取得資料)
 
 * www/js/term_view.js (處理 termbuf 轉 html 的模組)
 
@@ -43,7 +45,9 @@
 
 這部份已作了一些雛型，未來底層和中間層穩定後，只要修改這層就可以更換 UI 相關的 framework，檔案有:
 
-* www/js/index.js (和 cordova 框架連接的部份，從 cordova 來的事件在此處理)
+* www/js/index.js (和 cordova 框架連接的部份，從 cordova 來的事件在此處理，這邊禎測語系後跳轉到該語系的頁面)
+
+* www/js/main.js (和 cordova 框架連接的部份，從 cordova 來的事件在此處理)
 
 * www/js/appController.js (angularJS 的 controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
 
@@ -51,7 +55,11 @@
 
 * www/lib/onsen/* (目前使用的 UI framework lib)
 
-* www/index.html (主 UI，目前是 angularJS 的 view)
+* www/index.html (主 UI，目前是 angularJS 的 view，偵測語系後跳轉到該語系的頁面)
+
+* www/zh-tw.html (主 UI，中文版，目前是 angularJS 的 view)
+
+* www/en.html (主 UI，英文版，目前是 angularJS 的 view)
 
 ### 5.其他週邊模組:
 
