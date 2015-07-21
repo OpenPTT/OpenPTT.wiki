@@ -100,3 +100,9 @@ code 若有修改, 就再執行一次 cordova run 即可.
 
 ### 繼續閱讀模組相關的文件：
 https://github.com/OpenPTT/OpenPTT/wiki/Module-ZH-TW
+
+### 目前待解決的問題：
+
+https://github.com/OpenPTT/OpenPTT/issues
+
+看到還沒人認領的 issue 請不要客氣，馬上把 issue assign 給你自己吧!
