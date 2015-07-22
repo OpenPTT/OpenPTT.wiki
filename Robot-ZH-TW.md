@@ -78,8 +78,8 @@ termbuf 上面帶有一組當前 BBS client 24\*80 的完整資料，這些包�
 因為目前的設計帶有擴充性，只要針對不同的站台實作 robot_\*.js，stringParser_\*.js，objDefine_\*.js，
 然後透過 window.siteManager.regSite 註冊站台支援，就可以讓 OpenPTT 支援其他 BBS，
 例如要支援 PTT2 那就重新實作一組 PTT2 用的 robot(因為不同 BBS 要分析的畫面資料可能會長得不一樣，
-所以需要這製)。在 regSite 中可以指定站台的畫面大小，使用的通訊協定，甚至編碼
-(例如簡體中文 GB2312，但是目前的UAO部份只有u2b，bu2，所以簡中應該還需要加入對應的轉換檔)。
+所以需要特製)。在 regSite 中可以指定站台的畫面大小，使用的通訊協定，甚至編碼
+(例如簡體中文 GB2312，但是目前的 UAO 部份只有 u2b，bu2，所以簡中應該還需要加入對應的轉換檔)。
 
 ## robot 常用的指令:
 
