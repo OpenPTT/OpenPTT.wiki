@@ -49,25 +49,25 @@
 
 * www/js/main.js (和 cordova 框架連接的部份，從 cordova 來的事件在此處理)
 
-* www/js/appController.js (angularJS 的 controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
+* [www/js/appController.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/appController.js) (angularJS 的 controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
 
-* www/lib/angular/* (angularJS 的 lib)
+* [www/lib/angular/*](https://github.com/OpenPTT/OpenPTT/tree/master/www/lib/angular) (angularJS 的 lib)
 
-* www/lib/onsen/* (目前使用的 UI framework lib)
+* [www/lib/onsen/*](https://github.com/OpenPTT/OpenPTT/tree/master/www/lib/onsen) (目前使用的 UI framework lib)
 
 * www/index.html (主 UI，目前是 angularJS 的 view，偵測語系後跳轉到該語系的頁面)
 
-* www/zh-tw.html (主 UI，中文版，目前是 angularJS 的 view)
+* [www/zh-tw.html](https://github.com/OpenPTT/OpenPTT/blob/master/www/zh-tw.html) (主 UI，中文版，目前是 angularJS 的 view)
 
-* www/en.html (主 UI，英文版，目前是 angularJS 的 view)
+* [www/en.html](https://github.com/OpenPTT/OpenPTT/blob/master/www/en.html) (主 UI，英文版，目前是 angularJS 的 view)
 
 ### 5.其他週邊模組:
 
-* www/js/stringutil.js (一些其他的字串處理)
+* [www/js/stringutil.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/stringutil.js) (一些其他的字串處理)
 
 * www/js/symbolTable.js (非等寬字元表，這個之後應該拿掉)
 
-* www/js/uao_conv.js (UAO 轉換的 library，如果要支援非 unicode 的站台就會用到)
+* [www/js/uao_conv.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/uao_conv.js) (UAO 轉換的 library，如果要支援非 unicode 的站台就會用到)
 
 * www/js/uao_b2u_table.js (UAO 轉換表，big5 轉 unicode)
 
