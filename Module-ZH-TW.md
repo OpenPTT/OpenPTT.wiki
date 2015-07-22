@@ -15,31 +15,31 @@
 
 這部份已大致完成，未來應該不會有太大改動，檔案有:
 
-* www/js/telnet.js (telnet 協定部份)
+* [www/js/telnet.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/telnet.js) (telnet 協定部份)
 
-* www/js/paramiko.js (ssh 協定部份)
+* [www/js/paramiko.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/paramiko.js) (ssh 協定部份)
 
-* www/js/ssh.js (ssh 協定部份)
+* [www/js/ssh.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/ssh.js) (ssh 協定部份)
 
-* www/js/ansiparser.js (處理控制碼的模組) 
+* [www/js/ansiparser.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/ansiparser.js) (處理控制碼的模組) 
 
-* www/js/termbuf.js (控制和存放所有資料的 buffer，中間層的 robot 從這邊取得資料)
+* [www/js/termbuf.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/termbuf.js) (控制和存放所有資料的 buffer，中間層的 robot 從這邊取得資料)
 
 ### 3.中間層 Robot 的實作
 
 這部份已作了一些雛型，還有很多改進空間，檔案有:
 
-* www/js/bbsCore.js (主要的 API 層，UI層只會接觸這個模組，不會接觸其他模組)
+* [www/js/bbsCore.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/bbsCore.js) (主要的 API 層，UI層只會接觸這個模組，不會接觸其他模組)
 
-* www/js/prefsHandler.js (處理設定值的模組，所有儲存動作都在這裡處理)
+* [www/js/prefsHandler.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/prefsHandler.js) (處理設定值的模組，所有儲存動作都在這裡處理)
 
-* www/js/robot_ptt.js (針對不同站台的行為的機器人在這邊定義，接受 bbsCore 來的命令抓特定的資料，透過下層連線送出操作，然後從 termbuf 取出資料，返回給 bbsCore，再由 bbsCore 丟回給 UI 層作呈現)
+* [www/js/robot_ptt.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/robot_ptt.js) (針對不同站台的行為的機器人在這邊定義，接受 bbsCore 來的命令抓特定的資料，透過下層連線送出操作，然後從 termbuf 取出資料，返回給 bbsCore，再由 bbsCore 丟回給 UI 層作呈現)
 
-* www/js/stringParser_ptt.js (針對不同站台定義一些字串分析和處理的函數)
+* [www/js/stringParser_ptt.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/stringParser_ptt.js) (針對不同站台定義一些字串分析和處理的函數)
 
-* www/js/objDefine_ptt.js (定義了看版/文章/信件，這三種物件，可以透過物件上的方法去操作 robot 取得資料)
+* [www/js/objDefine_ptt.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/objDefine_ptt.js) (定義了看版/文章/信件，這三種物件，可以透過物件上的方法去操作 robot 取得資料)
 
-* www/js/term_view.js (處理 termbuf 轉 html 的模組)
+* [www/js/term_view.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/term_view.js) (處理 termbuf 轉 html 的模組)
 
 ### 4.上層 UI 的實作
 
