@@ -60,9 +60,12 @@ robot 會先送出幾個連續的左鍵來讓 BBS 畫面退到主選單，
 ## termbuf 可以提供 robot 哪些資料？
 
 termbuf 上面帶有一組當前 BBS client 24\*80 的完整資料，這些包括：
-1.畫面上的字元，透過 getRowText() 可以取得。
-2.畫面上的前景和背景顏色，透過 getColorArray() 可以取得。
-3.BBS 畫面的游標當前的位置，透過 cur_x 和 cur_y 可以取得。
+
+1. 畫面上的字元，透過 getRowText() 可以取得。
+
+2. 畫面上的前景和背景顏色，透過 getColorArray() 可以取得。
+
+3. BBS 畫面的游標當前的位置，透過 cur_x 和 cur_y 可以取得。
 
 ## termbuf 可以提供超過24\*80的資料嗎？
 
