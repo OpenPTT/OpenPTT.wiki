@@ -81,6 +81,8 @@ BBS站台 ←→ Telnet/SSH ←→ termbuf ←→ robot ←→ bbsCore ←→ Ap
 
 模組 robot：https://github.com/OpenPTT/OpenPTT/wiki/Robot-ZH-TW
 
+模組 objDefine：https://github.com/OpenPTT/OpenPTT/wiki/objDefine-ZH-TW
+
 ## 有關的資源:
 
 * https://cordova.apache.org/
