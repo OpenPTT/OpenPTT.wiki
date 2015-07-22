@@ -77,6 +77,10 @@
 
 BBS站台 ←→ Telnet/SSH ←→ termbuf ←→ robot ←→ bbsCore ←→ AppController ←→ UI/Html
 
+### 繼續閱讀模組相關的文件：
+
+模組 robot：https://github.com/OpenPTT/OpenPTT/wiki/Robot-ZH-TW
+
 ## 有關的資源:
 
 * https://cordova.apache.org/
@@ -84,7 +88,4 @@ BBS站台 ←→ Telnet/SSH ←→ termbuf ←→ robot ←→ bbsCore ←→ Ap
 * http://onsen.io/
 
 * http://ionicons.com/
-
-
-
 
