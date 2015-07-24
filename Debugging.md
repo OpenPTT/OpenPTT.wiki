@@ -22,8 +22,10 @@
 ## Linux
 ### 只使用 Android SDK
 * 到 [https://developer.android.com/sdk/index.html#Other](https://developer.android.com/sdk/index.html#Other) 下載android-sdk_****-linux.tgz，並解壓執行android，安裝元件同windows
+
 ### 使用Genymotion
 * 同windows
+
 ***
 
 # 使用Google Chrome Debug
