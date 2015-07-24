@@ -83,6 +83,9 @@ BBS站台 ←→ Telnet/SSH ←→ termbuf ←→ robot ←→ bbsCore ←→ Ap
 
 模組 objDefine：https://github.com/OpenPTT/OpenPTT/wiki/objDefine-ZH-TW
 
+### 專案除錯相關的文件：
+https://github.com/OpenPTT/OpenPTT/wiki/Debugging
+
 ## 有關的資源:
 
 * https://cordova.apache.org/
