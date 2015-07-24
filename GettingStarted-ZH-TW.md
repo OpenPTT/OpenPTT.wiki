@@ -101,6 +101,9 @@ code 若有修改, 就再執行一次 cordova run 即可.
 ### 繼續閱讀模組相關的文件：
 https://github.com/OpenPTT/OpenPTT/wiki/Module-ZH-TW
 
+### 專案除錯相關的文件：
+https://github.com/OpenPTT/OpenPTT/wiki/Debugging
+
 ### 目前待解決的問題：
 
 https://github.com/OpenPTT/OpenPTT/issues
