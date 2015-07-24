@@ -17,7 +17,10 @@
 * 開啟模擬器
 
 
-## Mac
+## Mac (待補充)
+* 開啟iOS模擬器
+* 在模擬器的主選單選 -> Debug -> Open System Log
+* 可以用過濾器搜尋 OpenPTT 的訊息
 
 ## Linux
 ### 只使用 Android SDK
