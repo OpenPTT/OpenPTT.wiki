@@ -88,7 +88,7 @@ VS2013 \ Solution Explorer \ CordovaApp.Phone \ Deploy
 `＄ cordova run android`
 
 ### iOS
-`＄ cd ./platform`
+`＄ cd ./platforms`
 
 `＄ cordova build ios`
 
