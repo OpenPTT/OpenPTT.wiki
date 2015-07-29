@@ -56,6 +56,10 @@
 
 ### Android
 `$ cordova platform add android`
+> Jackmoo: 如果以linux下遇到
+> `Unable to fetch platform android: Error: EACCES, mkdir '/home/<username>/tmp/'`
+> 根據 http://stackoverflow.com/questions/27211279/unable-to-fetch-platform-android-error-eacces
+> 這是因為`sudo npm install`造成的tmp folder權限問題 記得去把/home/<username>的tmp folder owner改回來
 
 ### iOS
 `$ cordova platform add ios`
