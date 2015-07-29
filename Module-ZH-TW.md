@@ -65,7 +65,7 @@
 
 ### 5.其他週邊模組:
 
-* [www/js/core/utils/stringutil.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/core/utils/stringutil.js) (一些其他的字串處理)
+* [www/js/core/utils/stringUtil.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/core/utils/stringUtil.js) (一些其他的字串處理)
 
 * www/js/core/utils/symbolTable.js (非等寬字元表，這個之後應該拿掉)
 
