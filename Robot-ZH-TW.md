@@ -73,23 +73,24 @@ termbuf 上面帶有一組當前 BBS client 24\*80 的完整資料，這些包�
 以後如果要加強 OpenPTT 的能力(例如，把畫面設成 24\*100，可以讓畫面更寬，一些長標題的文章的標題不會被切到，
 只要在 robot 中 window.siteManager.regSite 的地方把 80 改成更大的數字即可。
 
-## 為什麼是 robot_ptt.js 而不是 robot.js？
+## 能不能支援 PTT 以外的 BBS 站台？
 
-因為目前的設計帶有擴充性，只要針對不同的站台實作 robot_\*.js，stringParser_\*.js，objDefine_\*.js，
-然後透過 window.siteManager.regSite 註冊站台支援，就可以讓 OpenPTT 支援其他 BBS，
+目前的設計帶有擴充性，只要針對不同的站台實作 www/js/core/sites/ 裡面的檔案，
+然後透過 siteManager.regSite 註冊站台支援，就可以讓 OpenPTT 支援其他 BBS，
 例如要支援 PTT2 那就重新實作一組 PTT2 用的 robot(因為不同 BBS 要分析的畫面資料可能會長得不一樣，
 所以需要特製)。在 regSite 中可以指定站台的畫面大小，使用的通訊協定，甚至編碼
 (例如簡體中文 GB2312，但是目前的 UAO 部份只有 u2b，bu2，所以簡中應該還需要加入對應的轉換檔)。
 
 ## robot 常用的指令:
 
-* 方向鍵左 → `\x1b[D`
-* 方向鍵右 → `\x1b[C`
-* 方向鍵上 → `\x1b[A`
-* 方向鍵下 → `\x1b[B`
-* PageUp → `\x1b[5~`
-* PageDown → `\x1b[6~`
-* Home → `\x1b[1~`
-* End → `\x1b[4~`
-* Enter → `^M` 在 code 裡請用 `this.prefs.EnterChar` 代替
-* ctrl+z → `\x1a`
+* 方向鍵左 → `\x1b[D` 在 code 裡請用 `robotCmd.Left` 代替
+* 方向鍵右 → `\x1b[C` 在 code 裡請用 `robotCmd.Right` 代替
+* 方向鍵上 → `\x1b[A` 在 code 裡請用 `robotCmd.Up` 代替
+* 方向鍵下 → `\x1b[B` 在 code 裡請用 `robotCmd.Down` 代替
+* PageUp → `\x1b[5~` 在 code 裡請用 `robotCmd.PgUp` 代替
+* PageDown → `\x1b[6~` 在 code 裡請用 `robotCmd.PgDown` 代替
+* Home → `\x1b[1~` 在 code 裡請用 `robotCmd.Home` 代替
+* End → `\x1b[4~` 在 code 裡請用 `robotCmd.End` 代替
+* Enter → `^M` 在 code 裡請用 `robotCmd.Enter` 代替
+* ctrl+z → `\x1a` 在 code 裡請用 `robotCmd.CtrlZ` 代替
+* ctrl+p → `\x1a` 在 code 裡請用 `robotCmd.CtrlP` 代替
