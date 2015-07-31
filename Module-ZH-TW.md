@@ -96,3 +96,4 @@ https://github.com/OpenPTT/OpenPTT/wiki/Debugging
 
 * http://ionicons.com/
 
+* http://requirejs.org/
