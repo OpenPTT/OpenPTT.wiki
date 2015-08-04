@@ -33,7 +33,7 @@
 
 * [www/js/core/utils/prefsHandler.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/core/utils/prefsHandler.js) (處理設定值的模組，所有儲存動作都在這裡處理)
 
-* [www/js/sites/ptt/robot.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/core/sites/ptt/robot.js) (針對不同站台的行為的機器人在這邊定義，接受 bbsCore 來的命令抓特定的資料，透過下層連線送出操作，然後從 termbuf 取出資料，返回給 bbsCore，再由 bbsCore 丟回給 UI 層作呈現)
+* [www/js/sites/ptt/robot.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/sites/ptt/robot.js) (針對不同站台的行為的機器人在這邊定義，接受 bbsCore 來的命令抓特定的資料，透過下層連線送出操作，然後從 termbuf 取出資料，返回給 bbsCore，再由 bbsCore 丟回給 UI 層作呈現)
 
 * [www/js/sites/ptt/stringParser.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/sites/ptt/stringParser.js) (針對不同站台定義一些字串分析和處理的函數)
 
