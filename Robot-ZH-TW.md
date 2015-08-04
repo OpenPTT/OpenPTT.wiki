@@ -94,3 +94,21 @@ termbuf 上面帶有一組當前 BBS client 24\*80 的完整資料，這些包�
 * Enter → `^M` 在 code 裡請用 `robotCmd.Enter` 代替
 * ctrl+z → `\x1a` 在 code 裡請用 `robotCmd.CtrlZ` 代替
 * ctrl+p → `\x1a` 在 code 裡請用 `robotCmd.CtrlP` 代替
+
+## robot 修改/研究/除錯:
+
+工具:
+* https://github.com/OpenPTT/RobotView
+![2015-07-30 10 58 39](https://cloud.githubusercontent.com/assets/909570/8986218/c5ad25a0-370d-11e5-975c-9495618029ae.png)
+
+安裝方法:
+* 先到 https://github.com/nwjs/nw.js 下載打包好的 nw.js
+* 然後 clone RobotView，把下載好的 nw.js 解壓縮後放進去。(讓nw.exe/nwjs.app 和 package.json 在同一層目錄)
+* window 直接點 nw.exe 執行，Mac 下先按住 ctrl 再點 nwjs.app 執行。
+
+畫面左邊是 OpenPTT，右邊是目前 BBS 真正的畫面。
+這個工具是方便用來修改和 debug robot.js 的行為。
+用來觀察 robot 送出哪些東西，並觀察 termBuf 的狀態。
+
+* 每次修改 robot.js 後只要用右上角的重整就可以重新載入頁面。
+* 旁邊另一個鈕是叫出 chrome(webkit) 的 debug view，方便你查看 log 和錯誤訊息。
