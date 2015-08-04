@@ -20,6 +20,8 @@
 ### Windows
 `c:\> npm install -g cordova`
 
+`c:\> npm install -g grunt`
+
 > twy30: 以 npm (nodejs v0.12.6) 安裝 cordova@5.1.1 時，有遇到此 warning
 > `npm WARN installMany normalize-package-data was bundled with npm@1.3.4, but bundled package wasn't found in unpacked tree`
 > 目前看起來是沒有重大影響，試著執行 HelloWorld 專案也沒問題
@@ -29,11 +31,14 @@
 
 `$ sudo npm install -g ios-sim`
 
+`$ sudo npm install -g grunt`
+
 > 使用homebrew可以不需要sudo
 
 ### Linux-Ubuntu
 `$ sudo npm install -g cordova`
 
+`$ sudo npm install -g grunt`
 ***
 
 ## 下載本專案
@@ -41,6 +46,9 @@
 `$ git clone https://github.com/OpenPTT/OpenPTT.git openptt`
 
 `$ cd openptt`
+
+## 安裝必要的工具
+`$ npm install`
 
 ## 加入要開發的目標平台
 
@@ -77,6 +85,8 @@
 `$ cordova plugin add cordova-plugin-globalization`
 
 ***
+## 編譯語言包
+`＄ grunt`
 
 ## 執行專案
 
@@ -101,6 +111,7 @@ VS2013 \ Solution Explorer \ CordovaApp.Phone \ Deploy
 `＄ cordova run ios`
 
 code 若有修改, 就再執行一次 cordova run 即可.
+若有新增翻譯. 請重新執行 grunt 編譯語言包.
 
 ### 繼續閱讀模組相關的文件：
 https://github.com/OpenPTT/OpenPTT/wiki/Module-ZH-TW
