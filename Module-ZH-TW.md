@@ -45,11 +45,9 @@
 
 這部份已作了一些雛型，未來底層和中間層穩定後，只要修改這層就可以更換 UI 相關的 framework，檔案有:
 
-* [www/js/index.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/index.js) (和 cordova 框架連接的部份，從 cordova 來的事件在此處理，這邊偵測語系後跳轉到該語系的頁面)
-
 * [www/js/main.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/main.js) (和 cordova 框架連接的部份，從 cordova 來的事件在此處理、requireJS 的進入點)
 
-* [www/js/frontend/appController.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/frontend/appController.js) (angularJS 的 controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
+* [www/js/frontend/controllers/appController.js](https://github.com/OpenPTT/OpenPTT/blob/master/www/js/frontend/controllers/appController.js) (angularJS 的 controller，所有 UI 操作都會經過這邊，再去操作 bbsCore 這層 API)
 
 * [www/lib/angular/*](https://github.com/OpenPTT/OpenPTT/tree/master/www/lib/angular) (angularJS 的 lib)
 
@@ -58,10 +56,6 @@
 * [www/lib/requirejs/*](https://github.com/OpenPTT/OpenPTT/tree/master/www/lib/requirejs) (Require.JS library)
 
 * www/index.html (主 UI，目前是 angularJS 的 view，偵測語系後跳轉到該語系的頁面)
-
-* [www/zh-tw.html](https://github.com/OpenPTT/OpenPTT/blob/master/www/zh-tw.html) (主 UI，中文版，目前是 angularJS 的 view)
-
-* [www/en.html](https://github.com/OpenPTT/OpenPTT/blob/master/www/en.html) (主 UI，英文版，目前是 angularJS 的 view)
 
 ### 5.其他週邊模組:
 
