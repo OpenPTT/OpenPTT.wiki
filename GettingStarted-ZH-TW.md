@@ -33,6 +33,8 @@
 
 `$ sudo npm install -g grunt`
 
+`$ sudo npm install -g grunt-cli`
+
 > 使用homebrew可以不需要sudo
 
 ### Linux-Ubuntu
