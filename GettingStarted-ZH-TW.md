@@ -55,7 +55,6 @@
 >holybible:這邊安裝完後我發現自己的Win8的User Variable→PATH有錯。
 原本應該是分號，不知道為什麼是冒號?
 如果cordova執行不起來請檢查一下自己的User Variable->PATH
-
 錯的
 'C:\Users\YOGA2\AppData\Roaming\npm:C:\Users\YOGA2\AppData\Roaming\npm\node_modules\cordova'
 對的
