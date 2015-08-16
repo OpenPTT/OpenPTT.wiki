@@ -31,6 +31,8 @@
 
 `$ sudo npm install -g ios-sim`
 
+`$ sudo npm install -g ios-deploy`
+
 `$ sudo npm install -g grunt`
 
 `$ sudo npm install -g grunt-cli`
