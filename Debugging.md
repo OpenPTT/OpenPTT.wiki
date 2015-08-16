@@ -23,7 +23,7 @@
 * 在模擬器的主選單選 -> Debug -> Open System Log
 * 可以用過濾器搜尋 OpenPTT 的訊息
 
-### 使用 Xcode(參考[Cordova iOS Platform Guide](http://cordova.apache.org/docs/en/5.0.0/guide_platforms_ios_index.md.html#iOS%20Platform%20Guide))
+### 使用 Xcode (參考[Cordova iOS Platform Guide](http://cordova.apache.org/docs/en/5.0.0/guide_platforms_ios_index.md.html#iOS%20Platform%20Guide))
 * `$ cordova build ios`
 * 從 Finder 開啟 `platforms/ios/OpenPTT.xcodeproj`
 * 按下左上角的 Run (比較新版的 Xcode 只有一個箭頭 ▶) 即可部署到 iOS 模擬器上，並可在 Xcode 內右下方的視窗中看到 debug message，比如說 console.log() 或是 crash 時拋出的 Error message 都可以看到
